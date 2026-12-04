@@ -50,11 +50,12 @@ public class FlashcardApp extends Application {
         library = fileManager.load();
         System.out.println(fileManager.getLastMessage());
 
+        // Each screen is built once here. Each class decides what its screen shows.
         Screen decks = new DecksScreen(library);
-        Screen study = new PlaceholderScreen("Study");
-        Screen quiz = new PlaceholderScreen("Quiz");
-        Screen progress = new PlaceholderScreen("Progress");
-        Screen settings = new PlaceholderScreen("Settings");
+        Screen study = new StudyScreen(library);
+        Screen quiz = new QuizScreen(library);                 // Louisa-Lois
+        Screen progress = new ProgressScreen(library);         // Louisa-Lois
+        Screen settings = new SettingsScreen(library, fileManager);
 
         Label title = new Label("Flashcard Trainer");
         title.setStyle("-fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold;");
