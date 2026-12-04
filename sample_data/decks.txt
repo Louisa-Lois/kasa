@@ -1,0 +1,55 @@
+# Local Language Flashcard Trainer - saved decks
+DECK|Twi Basics|TWI|Everyday Twi words and greetings
+WORD|water|nsuo|noun|Mepɛ nsuo.|1|2026-12-04
+WORD|food|aduane|noun||1|2026-12-04
+WORD|house|fie|noun||1|2026-12-04
+WORD|friend|adamfo|noun||1|2026-12-04
+WORD|thank you|medaase|expression||1|2026-12-04
+WORD|welcome|akwaaba|greeting||1|2026-12-04
+WORD|good morning|maakye|greeting||1|2026-12-04
+PHRASE|How are you?|Ɛte sɛn?|greeting|How is it?|1|2026-12-04
+PHRASE|What is your name?|Wo din de sɛn?|introductions|Your name is what?|1|2026-12-04
+PHRASE|My name is Kofi|Me din de Kofi|introductions||1|2026-12-04
+PHRASE|Thank you very much|Medaase paa|polite||1|2026-12-04
+PHRASE|Please|Mepa wo kyɛw|polite|I beg you|1|2026-12-04
+END
+DECK|Ewe Basics|EWE|Everyday Ewe words and greetings
+WORD|water|tsi|noun||1|2026-12-04
+WORD|food|nuɖuɖu|noun||1|2026-12-04
+WORD|house|aƒe|noun||1|2026-12-04
+WORD|friend|xɔlɔ̃|noun||1|2026-12-04
+WORD|thank you|akpe|expression||1|2026-12-04
+WORD|welcome|woezɔ|greeting||1|2026-12-04
+WORD|good morning|ŋdi|greeting||1|2026-12-04
+WORD|please|meɖekuku|expression||1|2026-12-04
+PHRASE|How are you?|Efoa?|greeting|Did you wake up well?|1|2026-12-04
+PHRASE|Good morning to you all|Ŋdi na mi|greeting||1|2026-12-04
+PHRASE|My name is Kofi|Ŋkɔnye nye Kofi|introductions||1|2026-12-04
+PHRASE|Thank you all|Akpe na mi katã|polite||1|2026-12-04
+END
+DECK|Ga Basics|GA|Everyday Ga words and greetings
+WORD|water|nu|noun||1|2026-12-04
+WORD|food|niyenii|noun||1|2026-12-04
+WORD|house|shia|noun||1|2026-12-04
+WORD|welcome|atuu|greeting||1|2026-12-04
+WORD|come|ba|verb||1|2026-12-04
+WORD|thank you|oyiwaladɔŋ|expression||1|2026-12-04
+WORD|please|ofainɛ|expression||1|2026-12-04
+PHRASE|How are you?|Te oyɔɔ tɛŋŋ?|greeting||1|2026-12-04
+PHRASE|What is your name?|Mɛni ji ogbɛi?|introductions||1|2026-12-04
+PHRASE|My name is Kofi|Atsɛɔ mi Kofi|introductions|They call me Kofi|1|2026-12-04
+END
+DECK|Swahili Basics|SWAHILI|Everyday Swahili words and greetings
+WORD|water|maji|noun|Ninataka maji.|1|2026-12-04
+WORD|food|chakula|noun||1|2026-12-04
+WORD|house|nyumba|noun||1|2026-12-04
+WORD|friend|rafiki|noun||1|2026-12-04
+WORD|thank you|asante|expression||1|2026-12-04
+WORD|welcome|karibu|greeting||1|2026-12-04
+WORD|please|tafadhali|expression||1|2026-12-04
+PHRASE|How are you?|Habari yako?|greeting|Your news?|1|2026-12-04
+PHRASE|Good morning|Habari za asubuhi|greeting|News of the morning|1|2026-12-04
+PHRASE|My name is Kofi|Jina langu ni Kofi|introductions||1|2026-12-04
+PHRASE|Thank you very much|Asante sana|polite||1|2026-12-04
+PHRASE|Goodbye|Kwa heri|farewell||1|2026-12-04
+END
